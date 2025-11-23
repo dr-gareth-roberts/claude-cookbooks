@@ -1,0 +1,159 @@
+{
+  "generated_at": "2025-11-23T13:05:06.038370",
+  "budget_salary": 200000,
+  "shortlist": [
+    {
+      "name": "Jordan Lee",
+      "overall_score": 93.3,
+      "recommendation": "STRONG HIRE",
+      "component_scores": {
+        "technical_skills": 9.5,
+        "experience": 9.0,
+        "startup_fit": 10,
+        "education": 8,
+        "culture_fit": 9.2,
+        "salary_alignment": 10
+      },
+      "risks": [],
+      "strengths": [
+        "Exceptional technical skills (95.0%)",
+        "Outstanding culture fit (92.0%)",
+        "Experienced startup operator"
+      ],
+      "details": {
+        "years_experience": 6.0,
+        "tech_match": 95.0,
+        "startup_experience": true,
+        "education": "masters",
+        "culture_fit": 92.0,
+        "salary_expectation": 195000.0,
+        "notice_period": 4.0,
+        "current_company": "Stripe",
+        "location": "SF",
+        "notes": "Exceptional technical skills, payments experience"
+      }
+    },
+    {
+      "name": "Olivia Martin",
+      "overall_score": 92.8,
+      "recommendation": "STRONG HIRE",
+      "component_scores": {
+        "technical_skills": 9.4,
+        "experience": 9.0,
+        "startup_fit": 10,
+        "education": 8,
+        "culture_fit": 9.1,
+        "salary_alignment": 10
+      },
+      "risks": [],
+      "strengths": [
+        "Exceptional technical skills (94.0%)",
+        "Outstanding culture fit (91.0%)",
+        "Experienced startup operator"
+      ],
+      "details": {
+        "years_experience": 6.0,
+        "tech_match": 94.0,
+        "startup_experience": true,
+        "education": "masters",
+        "culture_fit": 91.0,
+        "salary_expectation": 200000.0,
+        "notice_period": 3.0,
+        "current_company": "Databricks",
+        "location": "SF",
+        "notes": "Exceptional all-around"
+      }
+    },
+    {
+      "name": "Daniel Park",
+      "overall_score": 92.4,
+      "recommendation": "STRONG HIRE",
+      "component_scores": {
+        "technical_skills": 9.3,
+        "experience": 9.0,
+        "startup_fit": 10,
+        "education": 8,
+        "culture_fit": 9.0,
+        "salary_alignment": 10
+      },
+      "risks": [],
+      "strengths": [
+        "Exceptional technical skills (93.0%)",
+        "Outstanding culture fit (90.0%)",
+        "Experienced startup operator"
+      ],
+      "details": {
+        "years_experience": 6.0,
+        "tech_match": 93.0,
+        "startup_experience": true,
+        "education": "masters",
+        "culture_fit": 90.0,
+        "salary_expectation": 190000.0,
+        "notice_period": 4.0,
+        "current_company": "Coinbase",
+        "location": "SF",
+        "notes": "Excellent crypto/fintech background"
+      }
+    },
+    {
+      "name": "Sarah Chen",
+      "overall_score": 91.8,
+      "recommendation": "STRONG HIRE",
+      "component_scores": {
+        "technical_skills": 9.2,
+        "experience": 10.0,
+        "startup_fit": 10,
+        "education": 8,
+        "culture_fit": 8.8,
+        "salary_alignment": 8
+      },
+      "risks": [],
+      "strengths": [
+        "Exceptional technical skills (92.0%)",
+        "Experienced startup operator"
+      ],
+      "details": {
+        "years_experience": 8.0,
+        "tech_match": 92.0,
+        "startup_experience": true,
+        "education": "masters",
+        "culture_fit": 88.0,
+        "salary_expectation": 210000.0,
+        "notice_period": 4.0,
+        "current_company": "Meta",
+        "location": "SF",
+        "notes": "Strong backend architect, led 10+ person teams"
+      }
+    },
+    {
+      "name": "Amanda Foster",
+      "overall_score": 90.7,
+      "recommendation": "STRONG HIRE",
+      "component_scores": {
+        "technical_skills": 9.1,
+        "experience": 9.5,
+        "startup_fit": 10,
+        "education": 6,
+        "culture_fit": 8.9,
+        "salary_alignment": 10
+      },
+      "risks": [],
+      "strengths": [
+        "Exceptional technical skills (91.0%)",
+        "Experienced startup operator"
+      ],
+      "details": {
+        "years_experience": 7.0,
+        "tech_match": 91.0,
+        "startup_experience": true,
+        "education": "bachelors",
+        "culture_fit": 89.0,
+        "salary_expectation": 200000.0,
+        "notice_period": 4.0,
+        "current_company": "Uber",
+        "location": "SF",
+        "notes": "Great all-around candidate"
+      }
+    }
+  ]
+}

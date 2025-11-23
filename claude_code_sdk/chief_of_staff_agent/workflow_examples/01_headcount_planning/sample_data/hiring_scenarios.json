@@ -1,0 +1,114 @@
+{
+  "decision": "Q2 2024 Engineering Headcount Expansion",
+  "context": {
+    "current_team_size": 50,
+    "current_engineers": 22,
+    "current_burn": 500000,
+    "current_runway_months": 20,
+    "growth_target": "Increase engineering velocity by 30% to support product roadmap"
+  },
+  "options": [
+    {
+      "name": "5 Senior Engineers",
+      "description": "Hire 5 experienced engineers (8+ years) with specialized skills",
+      "details": {
+        "headcount": 5,
+        "avg_salary": 200000,
+        "avg_equity_pct": 0.15,
+        "recruiting_fee_per_hire": 30000,
+        "onboarding_cost_per_hire": 5000,
+        "estimated_time_to_hire_weeks": 10,
+        "estimated_ramp_time_weeks": 6
+      },
+      "criteria_scores": {
+        "cost": 4,
+        "productivity_impact": 9,
+        "time_to_impact": 8,
+        "team_growth": 6,
+        "runway_impact": 5
+      },
+      "rationale": {
+        "cost": "Higher salaries but fewer recruiting cycles. $175K total per hire.",
+        "productivity_impact": "Immediate impact - can tackle complex architecture, mentor juniors, ship autonomously",
+        "time_to_impact": "4-6 week ramp time, can lead projects from day one",
+        "team_growth": "Can mentor existing team but limited junior pipeline development",
+        "runway_impact": "Burns $86,666/mo additional (1.7 months runway reduction)"
+      }
+    },
+    {
+      "name": "8 Junior Engineers",
+      "description": "Hire 8 early-career engineers (2-4 years) with strong fundamentals",
+      "details": {
+        "headcount": 8,
+        "avg_salary": 120000,
+        "avg_equity_pct": 0.10,
+        "recruiting_fee_per_hire": 18000,
+        "onboarding_cost_per_hire": 5000,
+        "estimated_time_to_hire_weeks": 6,
+        "estimated_ramp_time_weeks": 12
+      },
+      "criteria_scores": {
+        "cost": 7,
+        "productivity_impact": 6,
+        "time_to_impact": 4,
+        "team_growth": 9,
+        "runway_impact": 7
+      },
+      "rationale": {
+        "cost": "Lower salaries but more recruiting cycles. $143K total per hire.",
+        "productivity_impact": "Moderate impact - need direction and code review, less autonomous",
+        "time_to_impact": "10-12 week ramp time, need senior mentorship to be effective",
+        "team_growth": "Builds junior pipeline, creates career ladder, culture development",
+        "runway_impact": "Burns $83,200/mo additional (1.6 months runway reduction - similar to seniors)"
+      }
+    },
+    {
+      "name": "3 Senior + 3 Junior (Hybrid)",
+      "description": "Balanced approach: 3 seniors for leadership + 3 juniors for capacity",
+      "details": {
+        "headcount": 6,
+        "senior_count": 3,
+        "junior_count": 3,
+        "avg_salary": 160000,
+        "recruiting_fee_total": 144000,
+        "onboarding_cost_total": 30000,
+        "estimated_time_to_hire_weeks": 8,
+        "estimated_ramp_time_weeks": 8
+      },
+      "criteria_scores": {
+        "cost": 6,
+        "productivity_impact": 8,
+        "time_to_impact": 7,
+        "team_growth": 8,
+        "runway_impact": 6
+      },
+      "rationale": {
+        "cost": "Balanced - $600K in salaries + $174K in recruiting/onboarding",
+        "productivity_impact": "Seniors provide architecture and leadership, juniors add capacity",
+        "time_to_impact": "Seniors ramp in 6 weeks, juniors mentored by new seniors",
+        "team_growth": "Best of both worlds - immediate impact + pipeline development",
+        "runway_impact": "Burns $83,333/mo additional (1.65 months runway reduction)"
+      }
+    }
+  ],
+  "criteria_weights": {
+    "cost": 0.20,
+    "productivity_impact": 0.35,
+    "time_to_impact": 0.20,
+    "team_growth": 0.15,
+    "runway_impact": 0.10
+  },
+  "constraints": {
+    "max_monthly_burn_increase": 100000,
+    "min_runway_months": 18,
+    "max_time_to_hire_weeks": 12,
+    "current_senior_to_junior_ratio": "12:10",
+    "available_mentors": 8
+  },
+  "success_criteria": [
+    "Increase engineering velocity by 30% within 3 months of full team ramp",
+    "Maintain runway above 18 months",
+    "Complete hiring within Q2 2024",
+    "Improve senior/junior ratio for better mentorship capacity"
+  ]
+}

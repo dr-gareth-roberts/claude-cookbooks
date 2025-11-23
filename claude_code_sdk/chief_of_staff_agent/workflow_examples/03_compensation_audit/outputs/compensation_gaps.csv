@@ -1,0 +1,26 @@
+Name,Role,Level,Current Salary,Market Salary,Gap ($),Gap (%),Current Equity %,Market Equity %,Years at Company,Months Since Raise,Performance,Is Critical,Risk Level,Risk Score,Recommended Salary,Adjustment ($),Adjustment (%),Location
+Jamie Chen,Backend Engineer,Senior,"$175,000","$200,000","$-25,000",-12.5%,0.20%,0.15%,3.2,24,Exceeds,Yes,HIGH,78,"$190,000","$15,000",8.6%,SF
+Taylor Swift,Frontend Engineer,Senior,"$170,000","$190,000","$-20,000",-10.5%,0.15%,0.15%,2.8,20,Outstanding,Yes,HIGH,78,"$180,500","$10,500",6.2%,NYC
+Quinn Davis,Engineering Manager,Manager,"$200,000","$215,000","$-15,000",-7.0%,0.25%,0.25%,4.0,30,Exceeds,Yes,MODERATE,58,"$193,500","$-6,500",-3.2%,SF
+Skyler Brown,Product Manager,Senior,"$170,000","$185,000","$-15,000",-8.1%,0.20%,0.18%,2.5,22,Outstanding,Yes,MODERATE,58,"$166,500","$-3,500",-2.1%,NYC
+Charlie Scott,Engineering Manager,Manager,"$195,000","$215,000","$-20,000",-9.3%,0.24%,0.25%,3.2,24,Exceeds,Yes,MODERATE,58,"$193,500","$-1,500",-0.8%,NYC
+Alex Rodriguez,Backend Engineer,Senior,"$185,000","$200,000","$-15,000",-7.5%,0.18%,0.15%,2.5,18,Outstanding,Yes,MODERATE,45,"$180,000","$-5,000",-2.7%,SF
+Avery Johnson,ML Engineer,Senior,"$190,000","$210,000","$-20,000",-9.5%,0.22%,0.18%,2.0,14,Outstanding,Yes,MODERATE,45,"$189,000","$-1,000",-0.5%,Remote
+Sage Thompson,Designer,Senior,"$160,000","$170,000","$-10,000",-5.9%,0.14%,0.14%,3.0,28,Exceeds,No,MODERATE,45,"$153,000","$-7,000",-4.4%,SF
+River Kim,Data Scientist,Senior,"$175,000","$190,000","$-15,000",-7.9%,0.18%,0.17%,2.2,16,Outstanding,Yes,MODERATE,45,"$171,000","$-4,000",-2.3%,Remote
+Ellis Anderson,DevOps Engineer,Mid,"$155,000","$165,000","$-10,000",-6.1%,0.14%,0.13%,2.2,20,Exceeds,No,MODERATE,45,"$148,500","$-6,500",-4.2%,Remote
+Harper Martinez,ML Engineer,Mid,"$165,000","$175,000","$-10,000",-5.7%,0.16%,0.15%,1.8,14,Outstanding,Yes,MODERATE,45,"$157,500","$-7,500",-4.5%,Remote
+Finley Turner,Backend Engineer,Senior,"$178,000","$200,000","$-22,000",-11.0%,0.16%,0.15%,3.5,26,Meets,No,MODERATE,45,"$190,000","$12,000",6.7%,Austin
+Dakota Lopez,Backend Engineer,Mid,"$145,000","$160,000","$-15,000",-9.4%,0.14%,0.12%,2.0,18,Exceeds,No,MODERATE,35,"$144,000","$-1,000",-0.7%,Austin
+Kendall Wright,Data Scientist,Mid,"$160,000","$165,000","$-5,000",-3.0%,0.15%,0.14%,2.5,20,Exceeds,No,MODERATE,35,"$160,000",$0,0.0%,Seattle
+Riley Martinez,DevOps Engineer,Senior,"$195,000","$205,000","$-10,000",-4.9%,0.18%,0.16%,3.5,15,Exceeds,Yes,LOW,32,"$195,000",$0,0.0%,SF
+Phoenix Garcia,Backend Engineer,Senior,"$188,000","$200,000","$-12,000",-6.0%,0.17%,0.15%,2.8,12,Exceeds,Yes,LOW,32,"$180,000","$-8,000",-4.3%,SF
+Jordan Blake,Frontend Engineer,Senior,"$180,000","$190,000","$-10,000",-5.3%,0.16%,0.15%,1.8,10,Exceeds,No,LOW,25,"$171,000","$-9,000",-5.0%,SF
+Casey Park,Frontend Engineer,Junior,"$105,000","$115,000","$-10,000",-8.7%,0.10%,0.10%,1.2,8,Exceeds,No,LOW,25,"$103,500","$-1,500",-1.4%,Austin
+Emerson Moore,Product Manager,Mid,"$145,000","$150,000","$-5,000",-3.3%,0.14%,0.14%,2.0,18,Exceeds,No,LOW,25,"$145,000",$0,0.0%,SF
+Blake Evans,Backend Engineer,Senior,"$192,000","$200,000","$-8,000",-4.0%,0.19%,0.15%,1.5,8,Outstanding,Yes,LOW,19,"$192,000",$0,0.0%,SF
+Cameron White,Backend Engineer,Junior,"$115,000","$120,000","$-5,000",-4.2%,0.11%,0.10%,1.0,6,Exceeds,No,LOW,15,"$115,000",$0,0.0%,SF
+Morgan Lee,Backend Engineer,Junior,"$110,000","$120,000","$-10,000",-8.3%,0.12%,0.10%,1.5,12,Meets,No,MINIMAL,10,"$108,000","$-2,000",-1.8%,Remote
+Drew Williams,Product Manager,Mid,"$140,000","$150,000","$-10,000",-6.7%,0.15%,0.14%,1.8,12,Meets,No,MINIMAL,10,"$135,000","$-5,000",-3.6%,Remote
+Rowan Miller,Frontend Engineer,Mid,"$138,000","$150,000","$-12,000",-8.0%,0.13%,0.12%,1.5,10,Meets,No,MINIMAL,10,"$135,000","$-3,000",-2.2%,NYC
+Peyton Hall,Designer,Mid,"$135,000","$140,000","$-5,000",-3.6%,0.12%,0.11%,1.8,14,Meets,No,MINIMAL,10,"$135,000",$0,0.0%,Remote

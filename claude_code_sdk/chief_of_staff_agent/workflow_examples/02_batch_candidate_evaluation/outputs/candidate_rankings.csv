@@ -1,0 +1,26 @@
+Rank,Name,Overall Score,Recommendation,Tech Score,Experience Score,Startup Score,Education Score,Culture Score,Salary Score,Current Company,Location,Salary Expectation,Notice (weeks),Risk Count,Strength Count
+1,Jordan Lee,93.3,STRONG HIRE,9.5,9.0,10,8,9.2,10,Stripe,SF,195000.0,4.0,0,3
+2,Olivia Martin,92.8,STRONG HIRE,9.4,9.0,10,8,9.1,10,Databricks,SF,200000.0,3.0,0,3
+3,Daniel Park,92.4,STRONG HIRE,9.3,9.0,10,8,9.0,10,Coinbase,SF,190000.0,4.0,0,3
+4,Sarah Chen,91.8,STRONG HIRE,9.2,10.0,10,8,8.8,8,Meta,SF,210000.0,4.0,0,2
+5,Amanda Foster,90.7,STRONG HIRE,9.1,9.5,10,6,8.9,10,Uber,SF,200000.0,4.0,0,2
+6,Jennifer Liu,88.9,STRONG HIRE,9.0,8.5,10,6,9.3,10,Instacart,SF,185000.0,2.0,0,4
+7,David Kim,88.3,STRONG HIRE,8.9,9.8,10,6,8.7,8,Airbnb,LA,215000.0,6.0,0,1
+8,Michael Ross,87.4,STRONG HIRE,8.7,9.8,10,6,8.5,8,Lyft,SF,210000.0,5.0,0,1
+9,Marcus Johnson,87.0,STRONG HIRE,8.5,8.5,10,6,9.0,10,Startup,NYC,180000.0,2.0,0,4
+10,Natalie Kim,86.5,STRONG HIRE,8.8,9.2,10,8,8.4,6,Netflix,LA,230000.0,6.0,1,1
+11,James Mitchell,85.6,STRONG HIRE,8.4,9.5,10,6,8.3,8,Twitter,SF,220000.0,8.0,0,1
+12,Tyler Brown,84.8,HIRE,8.3,8.0,10,6,8.6,10,Series A,Austin,165000.0,3.0,0,1
+13,Kevin Zhang,84.3,HIRE,8.0,8.5,10,6,8.2,10,Startup,NYC,175000.0,3.0,0,2
+14,Alex Rivera,82.2,HIRE,8.8,6,10,6,8.5,10,Series B Startup,Remote,140000.0,2.0,0,2
+15,Ashley Nguyen,82.2,HIRE,8.6,6,10,6,8.9,10,YC Batch,SF,150000.0,2.0,0,2
+16,Sophia Martinez,80.3,HIRE,7.9,6,10,6,9.1,10,Seed Startup,Remote,145000.0,2.0,0,3
+17,Brian Taylor,80.3,HIRE,8.1,9.5,5,8,7.7,10,Amazon,Seattle,195000.0,8.0,1,0
+18,Michelle Anderson,79.3,HIRE,8.7,8.0,5,8,7.8,10,Microsoft,Seattle,170000.0,6.0,1,1
+19,Lisa Tran,78.7,HIRE,7.5,6,10,6,8.8,10,YC Startup,SF,130000.0,1.0,0,2
+20,Rachel Cohen,78.7,HIRE,8.6,10.0,5,6,7.6,8,IBM,Boston,205000.0,10.0,2,0
+21,Priya Patel,77.6,HIRE,7.8,9.0,5,10,7.5,7.5,Google,Seattle,250000.0,12.0,3,0
+22,Emily Wong,76.1,HIRE,8.2,8.0,5,6,8.0,10,Enterprise Corp,Austin,160000.0,8.0,1,1
+23,Ethan White,74.8,MAYBE,7.7,8.0,5,6,8.1,10,Big Corp,NYC,160000.0,6.0,1,1
+24,Robert Garcia,69.7,MAYBE,7.0,8.7,5,8,6.5,6.0,Oracle,Remote,280000.0,16.0,4,0
+25,Chris Evans,69.0,MAYBE,7.2,6,5,6,7.9,10,Consulting,Remote,125000.0,4.0,1,1

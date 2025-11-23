@@ -1,0 +1,26 @@
+name,role,level,current_salary,equity_pct,years_at_company,months_since_last_raise,performance_rating,is_critical,location
+Alex Rodriguez,Backend Engineer,Senior,185000,0.18,2.5,18,Outstanding,yes,SF
+Jamie Chen,Backend Engineer,Senior,175000,0.20,3.2,24,Exceeds,yes,SF
+Morgan Lee,Backend Engineer,Junior,110000,0.12,1.5,12,Meets,no,Remote
+Taylor Swift,Frontend Engineer,Senior,170000,0.15,2.8,20,Outstanding,yes,NYC
+Jordan Blake,Frontend Engineer,Senior,180000,0.16,1.8,10,Exceeds,no,SF
+Casey Park,Frontend Engineer,Junior,105000,0.10,1.2,8,Exceeds,no,Austin
+Riley Martinez,DevOps Engineer,Senior,195000,0.18,3.5,15,Exceeds,yes,SF
+Avery Johnson,ML Engineer,Senior,190000,0.22,2.0,14,Outstanding,yes,Remote
+Quinn Davis,Engineering Manager,Manager,200000,0.25,4.0,30,Exceeds,yes,SF
+Skyler Brown,Product Manager,Senior,170000,0.20,2.5,22,Outstanding,yes,NYC
+Drew Williams,Product Manager,Mid,140000,0.15,1.8,12,Meets,no,Remote
+Sage Thompson,Designer,Senior,160000,0.14,3.0,28,Exceeds,no,SF
+River Kim,Data Scientist,Senior,175000,0.18,2.2,16,Outstanding,yes,Remote
+Dakota Lopez,Backend Engineer,Mid,145000,0.14,2.0,18,Exceeds,no,Austin
+Phoenix Garcia,Backend Engineer,Senior,188000,0.17,2.8,12,Exceeds,yes,SF
+Rowan Miller,Frontend Engineer,Mid,138000,0.13,1.5,10,Meets,no,NYC
+Ellis Anderson,DevOps Engineer,Mid,155000,0.14,2.2,20,Exceeds,no,Remote
+Cameron White,Backend Engineer,Junior,115000,0.11,1.0,6,Exceeds,no,SF
+Harper Martinez,ML Engineer,Mid,165000,0.16,1.8,14,Outstanding,yes,Remote
+Finley Turner,Backend Engineer,Senior,178000,0.16,3.5,26,Meets,no,Austin
+Charlie Scott,Engineering Manager,Manager,195000,0.24,3.2,24,Exceeds,yes,NYC
+Emerson Moore,Product Manager,Mid,145000,0.14,2.0,18,Exceeds,no,SF
+Peyton Hall,Designer,Mid,135000,0.12,1.8,14,Meets,no,Remote
+Kendall Wright,Data Scientist,Mid,160000,0.15,2.5,20,Exceeds,no,Seattle
+Blake Evans,Backend Engineer,Senior,192000,0.19,1.5,8,Outstanding,yes,SF
