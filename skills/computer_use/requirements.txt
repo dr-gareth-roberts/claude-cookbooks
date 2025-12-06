@@ -1,0 +1,13 @@
+# Core dependencies
+anthropic>=0.39.0
+python-dotenv>=1.0.0
+
+# Jupyter notebook support
+ipykernel>=6.29.0
+notebook>=7.2.0
+
+# Image handling for screenshots
+Pillow>=10.0.0
+
+# Optional: For running in Docker/VM environments
+# docker>=7.0.0

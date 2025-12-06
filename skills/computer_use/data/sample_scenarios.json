@@ -1,0 +1,103 @@
+{
+  "description": "Sample scenarios for testing Computer Use automations",
+  "scenarios": [
+    {
+      "id": "login_basic",
+      "name": "Basic Login Flow",
+      "difficulty": "easy",
+      "steps": 4,
+      "description": "Log into a web application with email and password",
+      "workflow": [
+        {"action": "wait_for", "target": "login page has loaded"},
+        {"action": "type", "target": "email field", "value": "test@example.com"},
+        {"action": "type", "target": "password field", "value": "password123"},
+        {"action": "click", "target": "Login button", "verify": "dashboard appears"}
+      ],
+      "expected_result": "Successfully logged in, dashboard visible"
+    },
+    {
+      "id": "form_submission",
+      "name": "Form Submission",
+      "difficulty": "medium",
+      "steps": 7,
+      "description": "Fill out and submit a multi-field form",
+      "workflow": [
+        {"action": "click", "target": "New Entry button"},
+        {"action": "wait_for", "target": "form dialog appears"},
+        {"action": "type", "target": "Name field", "value": "John Doe"},
+        {"action": "type", "target": "Email field", "value": "john@example.com"},
+        {"action": "click", "target": "Category dropdown"},
+        {"action": "click", "target": "Technology option"},
+        {"action": "click", "target": "Submit button", "verify": "success message appears"}
+      ],
+      "expected_result": "Form submitted, confirmation shown"
+    },
+    {
+      "id": "data_extraction",
+      "name": "Dashboard Data Extraction",
+      "difficulty": "medium",
+      "steps": 5,
+      "description": "Extract metrics from a dashboard",
+      "workflow": [
+        {"action": "click", "target": "Reports menu"},
+        {"action": "click", "target": "Sales Dashboard"},
+        {"action": "wait_for", "target": "dashboard has loaded"},
+        {"action": "click", "target": "Last 30 Days filter"},
+        {"action": "extract", "target": "all visible metrics including revenue, orders, conversion rate"}
+      ],
+      "expected_result": "JSON object with extracted metrics"
+    },
+    {
+      "id": "multi_page_workflow",
+      "name": "Multi-Page Order Flow",
+      "difficulty": "hard",
+      "steps": 12,
+      "description": "Complete a multi-step order process",
+      "workflow": [
+        {"action": "click", "target": "Products menu"},
+        {"action": "click", "target": "Widget A product card"},
+        {"action": "wait_for", "target": "product page loaded"},
+        {"action": "click", "target": "Add to Cart button"},
+        {"action": "wait_for", "target": "cart updated notification"},
+        {"action": "click", "target": "Cart icon"},
+        {"action": "click", "target": "Proceed to Checkout"},
+        {"action": "wait_for", "target": "checkout page loaded"},
+        {"action": "type", "target": "shipping address field", "value": "123 Main St"},
+        {"action": "click", "target": "Continue to Payment"},
+        {"action": "wait_for", "target": "payment form loaded"},
+        {"action": "click", "target": "Place Order", "verify": "order confirmation with order number"}
+      ],
+      "expected_result": "Order placed, confirmation number received"
+    },
+    {
+      "id": "error_recovery",
+      "name": "Error Recovery Test",
+      "difficulty": "hard",
+      "steps": 6,
+      "description": "Handle an error and recover",
+      "workflow": [
+        {"action": "click", "target": "Submit button"},
+        {"action": "wait_for", "target": "error message appears"},
+        {"action": "extract", "target": "error message text"},
+        {"action": "click", "target": "Try Again button"},
+        {"action": "wait_for", "target": "form is ready"},
+        {"action": "click", "target": "Submit button", "verify": "success message"}
+      ],
+      "expected_result": "Error handled, submission succeeded on retry"
+    }
+  ],
+  "evaluation_criteria": {
+    "action_success_rate": {
+      "description": "Percentage of individual actions that succeed",
+      "target": 0.95
+    },
+    "workflow_completion_rate": {
+      "description": "Percentage of full workflows that complete",
+      "target": 0.90
+    },
+    "verification_accuracy": {
+      "description": "Percentage of verifications that correctly identify state",
+      "target": 0.98
+    }
+  }
+}
